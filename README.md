@@ -1,2 +1,2 @@
 # testrepo
-This is a test repo made for my GitHub course,.
+This is a introductory repo made for my GitHub course.
